@@ -75,8 +75,8 @@ h1 {
   margin: 12px 0;
   cursor: pointer;
 }
-h1:hover{
-    color: hsl(47, 88%, 63%);
+h1:hover {
+  color: hsl(47, 88%, 63%);
 }
 h3 {
   font-size: 1rem;
