@@ -1,0 +1,91 @@
+/* ===== Base / Reset ===== */
+body {
+  background-color: hsl(47, 88%, 63%);
+  margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Figtree", sans-serif;
+}
+/* ===== Layout ===== */
+.container {
+  background-color: hsl(0, 0%, 100%);
+  width: 50%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* ===== Components ===== */
+.card {
+  background-color: hsl(0, 0%, 100%);
+  width: 100%;
+  padding: 16px;
+  border-radius: 20px;
+}
+
+.card-content {
+  padding: 12px 0 0;
+}
+.card-image img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+.footer img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.footer span {
+  font-weight: 800;
+  font-size: 14px;
+  color: hsl(0, 0%, 7%);
+}
+.category {
+  background-color: hsl(47, 88%, 63%);
+  color: hsl(0, 0%, 7%);
+  font-weight: 800;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 5px;
+  display: inline-block;
+}
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* ===== Typography ===== */
+h1 {
+  font-size: 1.4rem;
+  color: hsl(0, 0%, 7%);
+  font-weight: 800;
+  margin: 12px 0;
+}
+h3 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+p {
+  font-size: 16px;
+  font-weight: 500;
+  color: hsl(0, 0%, 42%);
+}
+h1,
+h3,
+p {
+  text-align: left;
+}
+/* ===== Utilities ===== */
